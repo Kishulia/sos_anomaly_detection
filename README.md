@@ -1,7 +1,7 @@
 # Поиск аномальных респондентов SoS
 
 ## Запуск
-python solution_Marina_SHAD-111.py
+python solution_MishinaMD_SHAD-111.py
 
 ## Требования
 pip install -r requirements.txt
